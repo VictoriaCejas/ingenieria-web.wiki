@@ -25,7 +25,7 @@ Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela qu
 ====== Desventajas
 * Se puede perder
 * El profesional tiene que llevar la agenda a todos lados
-* Las agendas son muy caras actualmente(RATERA jajjaja te amo)
+* Las agendas son muy caras actualmente
 
 ===== Asistir al salón (tanto para sacar un turno, como para conocer los trabajos y hablar con el profesional)
 ====== Ventajas
@@ -149,7 +149,7 @@ Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela qu
 **Experiencia con la tecnología:** utiliza el correo electrónico para la facultad, y redes sociales. 
 
 ====Perfil de usuario número 3:
-{{https://http2.mlstatic.com/patron-blusa-de-mujer-D_NQ_NP_989640-MLV28003151798_082018-F.jpg| }}
+{{https://s17026.pcdn.co/wp-content/uploads/sites/13/2016/11/photo.png| }}
 
 **Nombre:** Micaela Abba
 
@@ -170,13 +170,15 @@ Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela qu
 **Experiencia con la tecnología:** utiliza todo tipo de programas, y redes sociales. Tiene mucha experiencia ya que estudia una carrera relacionada con la tecnología.
 
 
-Escenarios de uso:
+==Escenarios de uso:
 
-Cliente que busca sacar un turno en peluquería
-	Aquel usuario que desee obtener un turno, deberá seleccionar la sección “obtener turno”. Luego aplicará los filtros correspondientes para conseguir turnos con el profesional deseado. El cliente seleccionará fecha y hora disponible deseada, si no esta logueado/registrado, será este el momento en el que debe realizarse el inicio de sesión. Luego de confirmar el turno, al cliente le llegará un mail de confirmación.
-Emprendedor que quiere generar una nueva publicación sobre su trabajo
+====Cliente que busca sacar un turno en peluquería
+Aquel usuario que desee obtener un turno, deberá seleccionar la sección “obtener turno”. Luego aplicará los filtros correspondientes para conseguir turnos con el profesional deseado. El cliente seleccionará fecha y hora disponible deseada, si no esta logueado/registrado, será este el momento en el que debe realizarse el inicio de sesión. Luego de confirmar el turno, al cliente le llegará un mail de confirmación.
+
+====Emprendedor que quiere generar una nueva publicación sobre su trabajo
 El profesional tendrá la opción para generar nuevo contenido, una vez seleccionada dicha opción, podrá subir fotos, videos que se compartirán también, si se desea, en sus redes sociales. Una vez publicado el contenido, otros usuarios podrán calificar dicha publicación.
-Cliente que quiere conocer los cosmetólogos de la ciudad.
+
+====Cliente que quiere conocer los cosmetólogos de la ciudad.
 Una persona logueada, o no, tendrá la opción de seleccionar el rubro requerido, en este caso cosmetólogos, donde accederá a una lista con los perfiles resumidos de todos los expertos en cosmetología registrados en la página.
 
 
