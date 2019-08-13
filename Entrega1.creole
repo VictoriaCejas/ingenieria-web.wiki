@@ -1,0 +1,183 @@
+== Justificación del proyecto:
+El proyecto se trata de un sitio web donde diversos profesionales que brindan servicios de belleza en la ciudad de Rafaela, como cosmetólogos, manicuristas, maquilladores, pedicuras, peluqueros, etc. puedan dar a conocer sus trabajos, como así también sus clientes tengan la posibilidad de sacar turnos, comprar los productos ofrecidos, ver fotos de los demás usuarios, comentarlas,  y calificarlas.
+La compra de insumos a través del sitio le dará a los usuarios beneficios como descuentos, bonificaciones, o 2x1.
+Como así también, a partir de las publicaciones realizadas los profesionales podrán publicar promociones obteniendo ganadores según los criterios establecidos por los mismos. Estos ganadores también podrán acceder a una amplia variedad de beneficios. 
+
+==== Funcionamiento: 
+En cuanto al funcionamiento, la página contará con una clasificación según los distintos servicios ofrecidos (detallados anteriormente) donde los usuarios podrán consultar las distintas promociones y publicaciones. Además tendrá una sección de turnos, donde los clientes podrán seleccionar un servicio, un profesional y una fecha disponible para así poder reservarlo.
+Asimismo, el sitio brindará la opción de crear y administrar un perfil a aquellos profesionales que se registren para ofrecer sus trabajos.
+
+==== Que se espera:
+Se espera facilitarle a los usuarios sacar turnos, y adquirir productos. Como así también facilitarle a los profesionales una forma accesible de organizar sus turnos, mostrar los servicios y los trabajos realizados.
+
+==== Motivación:
+Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela que de a conocer distintos profesionales abocados a el área de belleza, y que a su vez te permita sacar turnos, o comprar productos ofrecidos por los mismos.
+
+== Análisis competitivo:
+
+==== Alternativas Offline:
+
+===== Agenda física de cada profesional
+====== Ventajas
+* El profesional puede estar al tanto continuamente de los turnos, ya que es el quien toma notas.
+* Permite una mejor organización
+* Permite registrar otras actividades además de los turnos otorgados.
+====== Desventajas
+* Se puede perder
+* El profesional tiene que llevar la agenda a todos lados
+* Las agendas son muy caras actualmente(RATERA jajjaja te amo)
+
+===== Asistir al salón (tanto para sacar un turno, como para conocer los trabajos y hablar con el profesional)
+====== Ventajas
+* Se conoce a la persona
+* Se pueden otorgar más rápido los turnos
+* El cliente puede conocer el lugar donde se presta el servicio
+====== Desventajas
+* Si hay mucha gente, el cliente tiene que esperar demasiado
+* Si se encuentra lejos de domicilio, se le puede dificultar al cliente llegar hasta allí
+* El cliente puede solicitar turnos solamente en los horarios en los que el local está abierto.
+
+===== Llamar al profesional por teléfono
+====== Ventajas
+* Mayor facilidad para obtener turnos
+* Se puede dar una mejor explicación de los servicios brindados
+* No hace falta que el cliente espere en el local, el profesional atenderá el teléfono cuando tenga tiempo 
+  disponible
+====== Desventajas
+* Puede resultar difícil para el cliente conseguir el número de teléfono del profesional
+* El cliente puede llamar varias veces al profesional y no conseguir ninguna respuesta.
+* Genera costos de adicionales para el cliente, y costos de mantenimiento para el profesional
+
+===== Radio (para dar conocer las promociones y hacer promociones)
+====== Ventajas
+* Método de difusión económico
+* No es necesario que los clientes sepan leer
+* Los clientes pueden escuchar la publicidad desde cualquier lugar (desde la casa, el trabajo, el auto, la 
+  playa)
+===== Desventajas
+* Actualmente la gente no escucha mucho la radio
+* No presenta elementos visuales
+* Si los receptores están muy ocupados, no le prestarán atención a los anuncios.
+
+==== Alternativas Online:
+
+===== Perfiles de los profesionales en las redes sociales (Facebook, Instagram)
+====== Ventajas
+* Acceso las 24 horas, los 7 días de la semana a la información del profesional
+* Son ampliamente usadas, tienen una llegada masiva.
+* Se pueden crear páginas para un emprendimiento de forma rápida e intuitiva.
+====== Desventajas
+* Se necesita tener una cuenta de dichas redes.
+* Si se quiere publicitar hay que pagar tarifas medianamente elevadas, lo que significa un gasto adicional para 
+  el profesional
+*  No permiten una gestión de turnos online.
+===== Wonoma.com 
+====== Ventajas
+* Tiene salones de toda latinoamérica.
+* Amplia variedad de salones en otras zonas (grandes ciudades y el extranjero).
+* Además del sitio web, cuenta con una aplicación para IOS y Android.
+====== Desventajas
+* No hay variedad de emprendedores rafaelinos.
+* No se puede reservar turno online para el emprendedor de Rafaela que usa esta herramienta
+* No se pueden observar los trabajos del profesional
+===== Whatsapp Bussines  (para consultas y reservas)
+====== Ventajas
+* Existe una comunicación directa con el usuario
+* Puede lanzar mensajes de promocion automaticos.
+* Se puede sincronizar los mensajes de Facebook con los de Whatsapp Business. 
+====== Desventajas
+* Brinda estadisticas pero son muy basicas, precarias.
+* El profesional debe estar pendiente de las preguntas o comentarios de los clientes.
+* Para funcionar necesita un telefono movil donde debe estar instalado.
+
+
+== Usuarios
+=== Clases
+
+**Administrador de la página:** Moderador encargado de aceptar a los nuevos emprendedores y moderar a usuarios que hagan un uso indebido del sitio
+
+**Emprendedor:** esta clase de usuarios es aquella interesada en dar a conocer los servicios que presta, como así también puede dar a conocer los productos que vende. Además, es aquel que busca una forma sencilla y fácil de organizar su emprendimiento y poder otorgar turnos a los clientes.
+
+**Cliente:** es aquel que usa el sitio para contratar servicios y comprar productos.
+
+**Anónimo:** usuario que entra a la página sin registro previo, para conocer los distintos profesionales que brindar servicios en el área de belleza de la ciudad de Rafaela.
+
+===Perfiles de usuarios:
+
+====Perfil de usuario número 1:
+
+{{https://cdnvos.lavoz.com.ar/sites/default/files/styles/box_128/public/nota_periodistica/me16fo02_0_1552060526.jpg| }}
+
+**Nombre:** Mariela Festa
+
+**Nombre de usuario:** MFesta_
+
+**Género:** femenino
+
+**Edad:** 40 años
+
+**Correo:** mfesta@gmail.com
+
+**Número telefónico:** 3492648318
+
+**Intereses:** manicura y peluquería.
+
+**Objetivo a corto plazo:** sacar un turno para el servicio de manicura.
+
+**Experiencia con la tecnología:** utiliza el correo electrónico, como así también las redes sociales. Ocasionalmente utiliza Microsoft Word , lee libros online.
+
+
+====Perfil de usuario número 2:
+{{https://li3.rightinthebox.com/images/128x128/201804/abmsen1523244438591.jpg| }}
+
+**Nombre:** Emanuel Gaido
+
+**Nombre de usuario:** EmaGaido8
+
+**Género:** masculino
+
+**Edad:** 22 años
+
+**Correo:** emitagaido@outlook.com
+
+**Número telefónico:** 3492668742
+
+**Intereses:** peluquería.
+
+**Objetivo a corto plazo:** sacar un turno para un corte de cabello.
+
+**Experiencia con la tecnología:** utiliza el correo electrónico para la facultad, y redes sociales. 
+
+====Perfil de usuario número 3:
+{{https://http2.mlstatic.com/patron-blusa-de-mujer-D_NQ_NP_989640-MLV28003151798_082018-F.jpg| }}
+
+**Nombre:** Micaela Abba
+
+**Nombre de usuario:** AbMicela
+
+**Género:** femenino
+
+**Edad:** 24 años 
+
+**Correo:** micaelabba@gmail.com
+
+**Número telefónico:** 3492669732
+
+**Intereses:** peluquería, manicura y pedicura
+
+**Objetivo a corto plazo:** administrar su emprendimiento a traves del sitio web.
+
+**Experiencia con la tecnología:** utiliza todo tipo de programas, y redes sociales. Tiene mucha experiencia ya que estudia una carrera relacionada con la tecnología.
+
+
+Escenarios de uso:
+
+Cliente que busca sacar un turno en peluquería
+	Aquel usuario que desee obtener un turno, deberá seleccionar la sección “obtener turno”. Luego aplicará los filtros correspondientes para conseguir turnos con el profesional deseado. El cliente seleccionará fecha y hora disponible deseada, si no esta logueado/registrado, será este el momento en el que debe realizarse el inicio de sesión. Luego de confirmar el turno, al cliente le llegará un mail de confirmación.
+Emprendedor que quiere generar una nueva publicación sobre su trabajo
+El profesional tendrá la opción para generar nuevo contenido, una vez seleccionada dicha opción, podrá subir fotos, videos que se compartirán también, si se desea, en sus redes sociales. Una vez publicado el contenido, otros usuarios podrán calificar dicha publicación.
+Cliente que quiere conocer los cosmetólogos de la ciudad.
+Una persona logueada, o no, tendrá la opción de seleccionar el rubro requerido, en este caso cosmetólogos, donde accederá a una lista con los perfiles resumidos de todos los expertos en cosmetología registrados en la página.
+
+
+.
