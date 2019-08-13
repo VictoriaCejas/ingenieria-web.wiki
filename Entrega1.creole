@@ -180,6 +180,3 @@ El profesional tendrá la opción para generar nuevo contenido, una vez seleccio
 
 ====Cliente que quiere conocer los cosmetólogos de la ciudad.
 Una persona logueada, o no, tendrá la opción de seleccionar el rubro requerido, en este caso cosmetólogos, donde accederá a una lista con los perfiles resumidos de todos los expertos en cosmetología registrados en la página.
-
-
-.
