@@ -4,6 +4,7 @@ El proyecto se trata de un sitio web que le permite a  diversos profesionales qu
 * publicar promociones
 * realizar sorteos
 * gestionar su agenda de turnos
+
 Además, los clientes podrán:
 * sacar turnos con el profesional que deseen
 * comprar los diversos productos ofrecidos
