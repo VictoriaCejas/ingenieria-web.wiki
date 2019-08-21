@@ -7,7 +7,7 @@ El proyecto se trata de un sitio web que le permite a  diversos profesionales qu
 
 Además, los clientes podrán:
 * sacar turnos con el profesional que deseen
-* comprar los diversos productos ofrecidos
+* consultar los diversos productos ofrecidos
 * publicar fotos
 * ver fotos de los demás clientes, comentarlas y calificarlas
 * acceder a promociones como descuentos, bonificaciones y 2 x 1
@@ -193,7 +193,7 @@ Para lograr lo anterior, entra al sitio desde su computadora, busca la opción d
 ====Emprendedor que quiere generar una nueva publicación sobre su trabajo
 Micaela Abba, profesional de peluquería, ha terminado de realizar una capacitación de peinados, como sus resultados fueron buenos ha decidido sacar fotos a sus creaciones para que sirvan de muestra en su página de “beauty daily”  y así sus clientes podrán observar sus trabajos.
 Para dicha situación, Micaela debe iniciar sesión en el sitio, entonces ingresará usuario y contraseña y seleccionará la opción iniciar sesión, el sitio la redirigirá a su perfil de profesional. Micaela selecciona la sección de catálogo/galería, al abrirse dicha sección podrá realizar el upload de las imágenes de sus peinados en formato .jpg seleccionando la opción “Subir”.
-Además de agregar a su galería, donde los clientes podrán reaccionar a las publicaciones comentando y calificando, las imágenes podrán ser compartidas a las redes sociales, para ello, Micaela al momento de cargar la imagen al sitio, deberá dar check/deslizar las opciones deseadas, “Compartir en Instagram”, “Compartir en Facebook” , “Compartir en Twitter”.
+Además de agregar a su galería, donde los clientes podrán reaccionar a las publicaciones comentando y calificando.
 
 ====Cliente que quiere conocer los peluqueros de la ciudad.
 Emanuel Gaido, tiene una cena importante en la noche, olvidó sacar turno de su peluquero habitual, como este esta ocupado, desea conocer peluqueros de la ciudad de Rafaela.
