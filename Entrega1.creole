@@ -1,7 +1,17 @@
 == Justificación del proyecto:
-El proyecto se trata de un sitio web donde diversos profesionales que brindan servicios de belleza en la ciudad de Rafaela, como cosmetólogos, manicuristas, maquilladores, pedicuras, peluqueros, etc. puedan dar a conocer sus trabajos, como así también sus clientes tengan la posibilidad de sacar turnos, comprar los productos ofrecidos, ver fotos de los demás usuarios, comentarlas,  y calificarlas.
-La compra de insumos a través del sitio le dará a los usuarios beneficios como descuentos, bonificaciones, o 2x1.
-Como así también, a partir de las publicaciones realizadas los profesionales podrán publicar promociones obteniendo ganadores según los criterios establecidos por los mismos. Estos ganadores también podrán acceder a una amplia variedad de beneficios. 
+El proyecto se trata de un sitio web que le permite a  diversos profesionales que brindan servicios de belleza en la ciudad de Rafaela (como cosmetólogos, manicuristas, maquilladores, pedicuras, peluqueros, etc.): 
+* dar a conocer sus trabajos
+* publicar promociones
+* realizar sorteos
+* gestionar su agenda de turnos
+Además, los clientes podrán:
+* sacar turnos con el profesional que deseen
+* comprar los diversos productos ofrecidos
+* publicar fotos
+* ver fotos de los demás clientes, comentarlas y calificarlas
+* acceder a promociones como descuentos, bonificaciones y 2 x 1
+* participar de sorteos propuestos por los profesionales
+
 
 ==== Funcionamiento: 
 En cuanto al funcionamiento, la página contará con una clasificación según los distintos servicios ofrecidos (detallados anteriormente) donde los usuarios podrán consultar las distintas promociones y publicaciones. Además tendrá una sección de turnos, donde los clientes podrán seleccionar un servicio, un profesional y una fecha disponible para así poder reservarlo.
@@ -88,13 +98,16 @@ Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela qu
 ====== Desventajas
 * Brinda estadisticas pero son muy basicas, precarias.
 * El profesional debe estar pendiente de las preguntas o comentarios de los clientes.
-* Para funcionar necesita un telefono movil donde debe estar instalado.
+* Para funcionar necesita un teléfono móvil donde debe estar instalado.
 
+La gran **desventaja** que presentan las alternativas, tanto offline como online, es que todas cumplen solo con una funcionalidad de las que el sitio a desarrollar ofrecerá. 
+
+//En base al análisis competitivo pudimos obtener que la gran desventaja que presentan las diferentes alternativas planteadas favorece al sitio, ya que tanto los profesionales como los clientes se verán motivados a utilizarlo porque al ofrecer varias funcionalidades los mismos podrán satisfacer sus intereses en un solo lugar. //
 
 == Usuarios
 === Clases
 
-**Administrador de la página:** Moderador encargado de aceptar a los nuevos emprendedores y moderar a usuarios que hagan un uso indebido del sitio
+**Administrador de la página:** es el encargado de moderar a los usuarios para que no hagan un uso indebido del sitio.
 
 **Emprendedor:** esta clase de usuarios es aquella interesada en dar a conocer los servicios que presta, como así también puede dar a conocer los productos que vende. Además, es aquel que busca una forma sencilla y fácil de organizar su emprendimiento y poder otorgar turnos a los clientes.
 
@@ -172,11 +185,16 @@ Nuestra motivación surge a partir de que no existen ningún sitio en Rafaela qu
 
 ==Escenarios de uso:
 
-====Cliente que busca sacar un turno en peluquería
-Aquel usuario que desee obtener un turno, deberá seleccionar la sección “obtener turno”. Luego aplicará los filtros correspondientes para conseguir turnos con el profesional deseado. El cliente seleccionará fecha y hora disponible deseada, si no esta logueado/registrado, será este el momento en el que debe realizarse el inicio de sesión. Luego de confirmar el turno, al cliente le llegará un mail de confirmación.
+====Cliente que busca sacar un turno en manicura
+Mariela Festa, de la localidad de Lehmann desea obtener un turno para su manicura, en Rafaela. 
+Para lograr lo anterior, entra al sitio desde su computadora, busca la opción de reservar turno, y la selecciona. Luego aplicará los filtros correspondientes a rubro y profesional, en ese momento, el sitio mostrará los días y horarios disponibles, Mariela seleccionará el que le parezca más adecuado. Al dar la confirmación del turno,si Mariela no esta logueada, deberá iniciar sesión, en el caso de no tener cuenta podrá registrarse, seleccionando dicha opción, que se muestra en el formulario de login. Cuando Mariela se loguea/registra, volverá a la página donde estaba reservando y podrá confirmar su turno donde será agregado a la lista de turnos de su perfil y le llegara un mail de confirmación para presentar su turno en caso de ser necesario. En el caso de que Mariela ya este logueada su turno será agregado a la lista de turnos de su perfil y le llegara un mail de confirmación. 
 
 ====Emprendedor que quiere generar una nueva publicación sobre su trabajo
-El profesional tendrá la opción para generar nuevo contenido, una vez seleccionada dicha opción, podrá subir fotos, videos que se compartirán también, si se desea, en sus redes sociales. Una vez publicado el contenido, otros usuarios podrán calificar dicha publicación.
+Micaela Abba, profesional de peluquería, ha terminado de realizar una capacitación de peinados, como sus resultados fueron buenos ha decidido sacar fotos a sus creaciones para que sirvan de muestra en su página de “beauty daily”  y así sus clientes podrán observar sus trabajos.
+Para dicha situación, Micaela debe iniciar sesión en el sitio, entonces ingresará usuario y contraseña y seleccionará la opción iniciar sesión, el sitio la redirigirá a su perfil de profesional. Micaela selecciona la sección de catálogo/galería, al abrirse dicha sección podrá realizar el upload de las imágenes de sus peinados en formato .jpg seleccionando la opción “Subir”.
+Además de agregar a su galería, donde los clientes podrán reaccionar a las publicaciones comentando y calificando, las imágenes podrán ser compartidas a las redes sociales, para ello, Micaela al momento de cargar la imagen al sitio, deberá dar check/deslizar las opciones deseadas, “Compartir en Instagram”, “Compartir en Facebook” , “Compartir en Twitter”.
 
-====Cliente que quiere conocer los cosmetólogos de la ciudad.
-Una persona logueada, o no, tendrá la opción de seleccionar el rubro requerido, en este caso cosmetólogos, donde accederá a una lista con los perfiles resumidos de todos los expertos en cosmetología registrados en la página.
+====Cliente que quiere conocer los peluqueros de la ciudad.
+Emanuel Gaido, tiene una cena importante en la noche, olvidó sacar turno de su peluquero habitual, como este esta ocupado, desea conocer peluqueros de la ciudad de Rafaela.
+Para ello, Emanuel busca desde su teléfono móvil el sitio “beauty daily” en el mismo,  a través de la barra de búsqueda tipea la palabra “peluqueria”, le da enter y el sitio despliega una lista de todos los peluqueros registrados, a su vez, tendrá las opciones para filtrar (por servicios, descuentos, género que trabaja, entre otros).
+Como aclaración, no es necesario que Emanuel esté logueado.
