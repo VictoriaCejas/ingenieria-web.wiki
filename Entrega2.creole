@@ -1,6 +1,6 @@
 == Diagrama de flujo de estados de usuario:
 
-{{https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.royalcanin.es%2Fwp-content%2Fuploads%2F2017%2F01%2Fgatos-de-interior.jpg&imgrefurl=https%3A%2F%2Fwww.royalcanin.es%2Fgatos-de-interior&docid=WoREZWq2zbG45M&tbnid=ZEsUl4hxu8VCaM%3A&vet=10ahUKEwj0z-Ox_57kAhUSDrkGHbXXAtsQMwjCASgAMAA..i&w=400&h=338&bih=657&biw=1366&q=gatos&ved=0ahUKEwj0z-Ox_57kAhUSDrkGHbXXAtsQMwjCASgAMAA&iact=mrc&uact=8| }}
+{{https://i.imgur.com/aXvAX9t.jpg| Diagrama de flujo de estados de usuarios}}
 
 ====== Estados de usuarios:
 * Pendiente de activación: son aquellos usuarios que se han registrado pero no han confirmado su dirección de correo electrónico
@@ -12,5 +12,5 @@ Dentro de este estado también están los administradores del sitio que se han c
 
 == Diagrama del flujo de páginas de registración y activación de usuarios:
 
-{{https://drive.google.com/open?id=1qeD7imO_UXKzZnqdJOS0_BFFpTODm8pj|Diagrama del flujo de paginas}}
+{{https://i.imgur.com/gxBrWDT.jpg|Diagrama de flujo de paginas de registracion}}
 
