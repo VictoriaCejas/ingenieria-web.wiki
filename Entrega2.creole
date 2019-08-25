@@ -1,6 +1,7 @@
 == Diagrama de flujo de estados de usuario:
-{{https://www.dropbox.com/s/8s6fedamj407abo/Flujo%20de%20estado%20de%20los%20usuarios2.jpeg?dl=0|Flujo de estados de usuario}}
-[[https://www.dropbox.com/s/8s6fedamj407abo/Flujo%20de%20estado%20de%20los%20usuarios2.jpeg?dl=0|]]
+
+{{https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.royalcanin.es%2Fwp-content%2Fuploads%2F2017%2F01%2Fgatos-de-interior.jpg&imgrefurl=https%3A%2F%2Fwww.royalcanin.es%2Fgatos-de-interior&docid=WoREZWq2zbG45M&tbnid=ZEsUl4hxu8VCaM%3A&vet=10ahUKEwj0z-Ox_57kAhUSDrkGHbXXAtsQMwjCASgAMAA..i&w=400&h=338&bih=657&biw=1366&q=gatos&ved=0ahUKEwj0z-Ox_57kAhUSDrkGHbXXAtsQMwjCASgAMAA&iact=mrc&uact=8| }}
+
 ====== Estados de usuarios:
 * Pendiente de activación: son aquellos usuarios que se han registrado pero no han confirmado su dirección de correo electrónico
 * Activo: son aquellos usuarios que se han registrado con redes sociales, o que han confirmado su dirección de correo electrónico. 
