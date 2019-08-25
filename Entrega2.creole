@@ -1,5 +1,6 @@
 == Diagrama de flujo de estados de usuario:
 {{https://www.dropbox.com/s/8s6fedamj407abo/Flujo%20de%20estado%20de%20los%20usuarios2.jpeg?dl=0|Flujo de estados de usuario}}
+[[https://www.dropbox.com/s/8s6fedamj407abo/Flujo%20de%20estado%20de%20los%20usuarios2.jpeg?dl=0|]]
 ====== Estados de usuarios:
 * Pendiente de activación: son aquellos usuarios que se han registrado pero no han confirmado su dirección de correo electrónico
 * Activo: son aquellos usuarios que se han registrado con redes sociales, o que han confirmado su dirección de correo electrónico. 
