@@ -1,6 +1,5 @@
 == Diagrama de flujo de estados de usuario:
-{{https://drive.google.com/drive/u/0/folders/1hDTwsu5kMWfY2ZGUduoYC7h61DvY2g-4| }}
-{{https://drive.google.com/open?id=1AXby4EQN0yHtHQmvHW0TN9C93XNblYq8|Diagrama de flujo de estados de usuarios}}
+{{https://drive.google.com/file/d/1AXby4EQN0yHtHQmvHW0TN9C93XNblYq8| }}
 
 ====== Estados de usuarios:
 * Pendiente de activación: son aquellos usuarios que se han registrado pero no han confirmado su dirección de correo electrónico
