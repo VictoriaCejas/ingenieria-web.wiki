@@ -1,6 +1,6 @@
 == Diagrama de flujo de estados de usuario:
 
-{{https://i.imgur.com/aXvAX9t.jpg| Diagrama de flujo de estados de usuarios}}
+{{https://i.imgur.com/QRpquRQ.jpg|Diagrama de flujo de estados de usuarios}}
 
 ====== Estados de usuarios:
 * Pendiente de activación: son aquellos usuarios que se han registrado pero no han confirmado su dirección de correo electrónico
@@ -12,5 +12,5 @@ Dentro de este estado también están los administradores del sitio que se han c
 
 == Diagrama del flujo de páginas de registración y activación de usuarios:
 
-{{https://i.imgur.com/gxBrWDT.jpg|Diagrama de flujo de paginas de registracion}}
+{{https://i.imgur.com/ZXaJ0bc.jpg|Diagrama de flujo de paginas de registracion}}
 
