@@ -7,7 +7,6 @@
 * Activo: son aquellos usuarios que se han registrado con redes sociales, o que han confirmado su dirección de correo electrónico. 
 Dentro de este estado también están los administradores del sitio que se han creado una cuenta.
 * Bloqueado: son aquellos usuarios que han recibido demasiadas denuncias por hacer un uso indebido del sitio.
-* Suspendido: son aquellos usuarios que se han olvidado su contraseña y han bloqueado temporalmente su cuenta por seguridad.
 * Eliminado: son aquellos usuarios que han eliminado su cuenta. Estos usuarios permanecen por un lapso de 90 días, y luego son eliminados definitivamente. 
 
 == Diagrama del flujo de páginas de registración y activación de usuarios:
