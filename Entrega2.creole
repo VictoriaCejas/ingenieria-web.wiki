@@ -11,5 +11,5 @@ Dentro de este estado también están los administradores del sitio que se han c
 
 == Diagrama del flujo de páginas de registración y activación de usuarios:
 
-{{https://i.imgur.com/ZXaJ0bc.jpg|Diagrama de flujo de paginas de registracion}}
+{{https://i.imgur.com/sdNouXJ.jpg|Diagrama de flujo de paginas de registracion}}
 
