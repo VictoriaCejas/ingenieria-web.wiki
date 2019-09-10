@@ -1,6 +1,7 @@
 == Modelo de datos:
 {{https://i.imgur.com/z8mnX8A.png|Modelo de datos}}
 
+
 == Diagrama de flujo de estados del contenido:
 {{https://i.imgur.com/yzxSbm0.jpg|Diagrama de flujo de estados de contenido}}
 
