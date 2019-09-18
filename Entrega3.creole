@@ -3,8 +3,13 @@
 
 
 == Diagrama de flujo de estados del contenido:
-{{https://i.imgur.com/yzxSbm0.jpg|Diagrama de flujo de estados de contenido}}
+=== Diagrama de flujo de estados de las publicaciones:
+{{https://i.imgur.com/4FEfDta.jpg|Diagrama de flujo publicaciones}}
+
+=== Diagrama de flujo de estados de productos, servicios y empleados:
+
+{{https://i.imgur.com/QfaIWAt.jpg|Diagrama de flujo de estados de contenido}}
 
 == Diagrama de flujo de páginas:
-{{https://i.imgur.com/ibzLTY2.jpg|Diagrama de flujo de paginas}}
+{{https://i.imgur.com/vSlQ7DE.jpg|Diagrama de flujo de paginas}}
 //Cuando se hace referencia a "usuario" se habla del "usuario business". Los "usuarios business" son aquellos usuarios que se registran en el sitio para ofrecer sus productos y servicios//
